@@ -20,7 +20,6 @@ DataType
 
     int main()
     {
-
       // (1) Request memory 
 
       xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); // This is equivalent to int* ptr = new int; 
@@ -42,5 +41,4 @@ DataType
       //xzh::PoolFree(ptr); // If the destructor function is not needed to be called, it can be done like this, which is equivalent to "free(ptr)"; 
 
       return 0;
-
     }
