@@ -14,7 +14,7 @@ The macro used in this scene:
 
 DataType
 
-1. Basic Example 
+1.Basic Example 
 
 #include"pool.h"
 
