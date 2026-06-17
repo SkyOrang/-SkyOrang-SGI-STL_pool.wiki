@@ -24,7 +24,7 @@ int main()
 
      // (1) Request memory 
 
-  xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); // This is equivalent to int* ptr = new int; 
+    xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); // This is equivalent to int* ptr = new int; 
 
   // xzh::pool_ptr<int> ptr=xzh::PoolMalloc(DataType(int)); // If initialization is not required, it can be done like this: It is equivalent to int* ptr = (int*)malloc(sizeof(int)); 
 
