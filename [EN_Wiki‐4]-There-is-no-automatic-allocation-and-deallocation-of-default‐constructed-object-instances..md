@@ -21,11 +21,11 @@ struct A
 
 {
 
-A(int a)
+    A(int a)
 
-{
+    {
 
-_a=a;
+    _a=a;
 
 }
 
