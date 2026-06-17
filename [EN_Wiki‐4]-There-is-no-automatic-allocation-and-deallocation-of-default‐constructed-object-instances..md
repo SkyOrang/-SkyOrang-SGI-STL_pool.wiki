@@ -17,6 +17,7 @@ SDataType
 #include"pool.h"
 
 // A structure without a default constructor 
+
 struct A
 
 {
@@ -27,9 +28,9 @@ struct A
 
     _a=a;
 
-}
+    }
 
-int _a;
+    int _a;
 
 }
 
