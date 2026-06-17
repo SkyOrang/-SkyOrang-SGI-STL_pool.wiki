@@ -30,6 +30,7 @@ _a=a;
 }
 
 int _a;
+
 }
 
 int main()
