@@ -6,18 +6,18 @@ int main()
 
 {
 
-// (1) Request memory 
+    // (1) Request memory 
 
-xzh::pool_ptr<A, Array> ptr = xzh::PoolMalloc(ADataType(char), 4);  // This way, the space is allocated. Each character occupies one byte. Just specify the required number of bytes. 
+    xzh::pool_ptr<A, Array> ptr = xzh::PoolMalloc(ADataType(char), 4);  // This way, the space is allocated. Each character occupies one byte. Just specify the required number of bytes. 
 
-int* pr=(int*)(ptr.GetPtr()); // Obtain the native pointer 
+    int* pr=(int*)(ptr.GetPtr()); // Obtain the native pointer 
 
-*pr=2; // Assignment 
+    *pr=2; // Assignment 
 
-// (3) Release memory 
+    // (3) Release memory 
 
-xzh::PoolFree(ptr); // Release space 
+    xzh::PoolFree(ptr); // Release space 
 
-return 0;
+    return 0;
 
 }
