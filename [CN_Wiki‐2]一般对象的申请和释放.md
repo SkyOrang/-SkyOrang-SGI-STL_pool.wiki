@@ -22,6 +22,7 @@ DataType
 int main()
 
 {
+
     //（1）申请内存
 
     xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); //相当于 int* ptr= new int;
@@ -44,4 +45,5 @@ int main()
 
     
     return 0;
+
 }
