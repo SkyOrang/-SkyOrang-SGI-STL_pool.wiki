@@ -17,11 +17,11 @@ DataType
 
 1.基本示例
 
-#include"pool.h"
+    #include"pool.h"
 
-int main()
+    int main()
 
-{
+    {
 
     //（1）申请内存
 
@@ -46,4 +46,4 @@ int main()
     
     return 0;
 
-}
+    }
