@@ -37,13 +37,13 @@ DataType
 
       *pr=2;//间接赋值
 
-    //（3）释放内存
+      //（3）释放内存
 
-     xzh::PoolDelete(ptr);//用内存池指针作为参数释放相应内存,相当于delete ptr;
+       xzh::PoolDelete(ptr);//用内存池指针作为参数释放相应内存,相当于delete ptr;
 
-     //xzh::PoolFree(ptr); //如果不需要调用析构函数可以这样,相当于 free(ptr);
+       //xzh::PoolFree(ptr); //如果不需要调用析构函数可以这样,相当于 free(ptr);
 
     
-    return 0;
+      return 0;
 
     }
