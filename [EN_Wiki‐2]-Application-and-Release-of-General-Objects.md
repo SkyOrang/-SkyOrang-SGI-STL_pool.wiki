@@ -19,7 +19,6 @@ DataType
     #include"pool.h"
 
     int main()
-
     {
 
       // (1) Request memory 
