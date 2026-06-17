@@ -23,19 +23,19 @@ DataType
 
     {
 
-    //（1）申请内存
+      //（1）申请内存
 
-    xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); //相当于 int* ptr= new int;
+      xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); //相当于 int* ptr= new int;
 
-    // xzh::pool_ptr<int> ptr=xzh::PoolMalloc(DataType(int)); //如果不需要初始化可以这样,相当于 int* ptr=(int*)malloc(sizeof(int));
+      // xzh::pool_ptr<int> ptr=xzh::PoolMalloc(DataType(int)); //如果不需要初始化可以这样,相当于 int* ptr=(int*)malloc(sizeof(int));
 
-    //（2）赋值
+      //（2）赋值
 
-    *ptr=2;//直接用内存池指针解引用赋值
+      *ptr=2;//直接用内存池指针解引用赋值
 
-    int* pr=ptr.GetPtr();//获取原生的指针
+      int* pr=ptr.GetPtr();//获取原生的指针
 
-    *pr=2;//间接赋值
+      *pr=2;//间接赋值
 
     //（3）释放内存
 
