@@ -16,11 +16,11 @@ DataType
 
 1.Basic Example 
 
-   #include"pool.h"
+    #include"pool.h"
 
-   int main()
+    int main()
 
-   {
+    {
 
     // (1) Request memory 
 
