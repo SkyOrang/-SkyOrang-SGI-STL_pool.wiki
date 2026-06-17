@@ -16,13 +16,13 @@ DataType
 
 1.Basic Example 
 
-#include"pool.h"
+   #include"pool.h"
 
-int main()
+   int main()
 
-{
+   {
 
-     // (1) Request memory 
+    // (1) Request memory 
 
     xzh::pool_ptr<int> ptr=xzh::PoolNew(DataType(int)); // This is equivalent to int* ptr = new int; 
 
